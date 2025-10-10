@@ -4,7 +4,8 @@
     --color-text-primary: #E0E0E0; /* Off-White */
     --color-text-secondary: #797982; /* Muted Titanium Gray */
     --color-accent-cta: #007AFF; /* Apple Blue for CTA */
-    --font-primary: 'Inter', sans-serif;
+    /* UPDATED: Using Tajawal as the primary font for Arabic */
+    --font-primary: 'Tajawal', sans-serif;
 }
 
 /* Base Styles (Sleek and Minimal) */
@@ -14,20 +15,21 @@ body {
     font-family: var(--font-primary);
     margin: 0;
     padding: 0;
-    line-height: 1.6;
-    text-align: center;
+    line-height: 1.8; /* Increased line-height for better Arabic readability */
+    /* NOTE: Centered text for the Hero/Header is fine, alignment will be right in content sections */
 }
 
-/* Header/Hero Section */
+/* Header/Hero Section (Remains Center-Aligned for Impact) */
 .hero-section {
-    padding: 15vh 10%; /* Lots of black space */
-    border-bottom: 1px solid var(--color-text-secondary); /* Subtle metallic divider */
+    padding: 15vh 10%; 
+    border-bottom: 1px solid var(--color-text-secondary);
+    text-align: center; /* Center alignment is effective for hero text */
 }
 
 .hero-section h1 {
     font-size: 4em;
-    font-weight: 100; /* Ultra-thin font weight for premium feel */
-    letter-spacing: 0.2em;
+    font-weight: 200; /* Used a slightly heavier weight than 100 for Arabic legibility */
+    letter-spacing: 0.1em; /* Reduced letter-spacing for Arabic */
     margin-bottom: 0.2em;
 }
 
@@ -51,7 +53,7 @@ body {
 }
 
 .cta-button:hover {
-    background-color: #0056b3; /* Darker blue on hover */
+    background-color: #0056b3;
 }
 
 /* Content Sections */
@@ -59,6 +61,8 @@ body {
     padding: 10vh 20%;
     margin: 0 auto;
     max-width: 1000px;
+    /* ADDED: Alignment for content sections follows RTL standard */
+    text-align: right; 
 }
 
 .content-section h3 {
@@ -71,14 +75,16 @@ body {
 .content-section p {
     font-size: 1.1em;
     color: var(--color-text-primary);
-    text-align: left;
+    /* Crucial Change: Right-aligned text for Arabic flow */
+    text-align: right; 
     margin: 20px 0;
 }
 
 /* Skill Tags (Detail-Oriented Element) */
 .skills-grid {
     display: flex;
-    justify-content: center;
+    /* UPDATED: Aligning skills to the right side of the section */
+    justify-content: flex-end; 
     gap: 15px;
     margin-top: 30px;
 }
@@ -89,12 +95,13 @@ body {
     color: var(--color-text-secondary);
     border-radius: 20px;
     font-size: 0.85em;
-    text-transform: uppercase;
-    letter-spacing: 1px;
+    /* Keeping the uppercase/bold feel for the tags */
+    font-weight: 700;
 }
 
 /* Contact Section Links */
 .contact-section a {
+    /* Alignment for links is correct based on the section's text-align: right */
     display: block;
     margin: 15px 0;
     font-size: 1.2em;
@@ -104,5 +111,5 @@ body {
 }
 
 .contact-section a:hover {
-    color: var(--color-accent-cta); /* Links pop on hover */
+    color: var(--color-accent-cta);
 }
