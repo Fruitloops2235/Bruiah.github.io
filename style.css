@@ -1,48 +1,108 @@
+/* Black Titanium Color Variables */
+:root {
+    --color-bg: #0D0D0D;       /* Very Dark Gray / Near Black */
+    --color-text-primary: #E0E0E0; /* Off-White */
+    --color-text-secondary: #797982; /* Muted Titanium Gray */
+    --color-accent-cta: #007AFF; /* Apple Blue for CTA */
+    --font-primary: 'Inter', sans-serif;
+}
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Islamic Prayer Times</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script> <!-- A placeholder for FontAwesome -->
-</head>
-<body>
-    <div id="app-container">
-        <div id="header">
-            <h1 id="location">Fetching location...</h1>
-            <p id="date"></p>
-        </div>
+/* Base Styles (Sleek and Minimal) */
+body {
+    background-color: var(--color-bg);
+    color: var(--color-text-primary);
+    font-family: var(--font-primary);
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    text-align: center;
+}
 
-        <div id="next-prayer-container">
-            <h2 id="next-prayer-name">Next Prayer</h2>
-            <p id="next-prayer-countdown">--:--:--</p>
-        </div>
+/* Header/Hero Section */
+.hero-section {
+    padding: 15vh 10%; /* Lots of black space */
+    border-bottom: 1px solid var(--color-text-secondary); /* Subtle metallic divider */
+}
 
-        <div id="prayer-times-container">
-            <!-- Prayer times will be injected here by JavaScript -->
-        </div>
+.hero-section h1 {
+    font-size: 4em;
+    font-weight: 100; /* Ultra-thin font weight for premium feel */
+    letter-spacing: 0.2em;
+    margin-bottom: 0.2em;
+}
 
-        <div id="settings-icon" onclick="toggleSettingsModal()">⚙️</div>
-    </div>
+.hero-section h2 {
+    font-size: 1.2em;
+    font-weight: 400;
+    color: var(--color-text-secondary);
+    margin-bottom: 3em;
+}
 
-    <div id="settings-modal" class="hidden">
-        <div class="modal-content">
-            <span class="close-button" onclick="toggleSettingsModal()">&times;</span>
-            <h2>Iqama Time Settings</h2>
-            <p>Set the minutes between Adhan and Iqama for each prayer.</p>
-            <div id="iqama-settings-form">
-                <!-- Iqama settings inputs will be injected here -->
-            </div>
-            <button id="save-settings-btn">Save Settings</button>
-        </div>
-    </div>
+/* CTA Button */
+.cta-button {
+    text-decoration: none;
+    color: var(--color-bg);
+    background-color: var(--color-accent-cta);
+    padding: 12px 30px;
+    border-radius: 5px;
+    font-weight: 700;
+    transition: background-color 0.2s ease;
+    display: inline-block;
+}
 
-    <script src="script.js"></script>
-</body>
-</html>
+.cta-button:hover {
+    background-color: #0056b3; /* Darker blue on hover */
+}
 
+/* Content Sections */
+.content-section {
+    padding: 10vh 20%;
+    margin: 0 auto;
+    max-width: 1000px;
+}
+
+.content-section h3 {
+    font-size: 2em;
+    font-weight: 700;
+    color: var(--color-text-primary);
+    margin-bottom: 1em;
+}
+
+.content-section p {
+    font-size: 1.1em;
+    color: var(--color-text-primary);
+    text-align: left;
+    margin: 20px 0;
+}
+
+/* Skill Tags (Detail-Oriented Element) */
+.skills-grid {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.skill-tag {
+    padding: 5px 15px;
+    border: 1px solid var(--color-text-secondary);
+    color: var(--color-text-secondary);
+    border-radius: 20px;
+    font-size: 0.85em;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Contact Section Links */
+.contact-section a {
+    display: block;
+    margin: 15px 0;
+    font-size: 1.2em;
+    color: var(--color-text-secondary);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.contact-section a:hover {
+    color: var(--color-accent-cta); /* Links pop on hover */
+}

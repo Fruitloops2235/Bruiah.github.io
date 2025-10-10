@@ -1,65 +1,39 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Prayer Times — Iqama & Alarms</title>
-  <link rel="stylesheet" href="styles.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Name | Black Titanium Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;400;700&display=swap" rel="stylesheet">
 </head>
 <body>
-  <main id="app">
-    <header>
-      <h1>Prayer Times</h1>
-      <div class="controls">
-        <button id="loc-btn">Use My Location</button>
-        <select id="method-select" aria-label="Calculation method"></select>
-        <button id="settings-btn">Settings</button>
-      </div>
+    <header class="hero-section">
+        <!-- The 'Inter' font is used here -->
+        <h1>YOUR NAME</h1>
+        <h2>DESIGN. CODE. REFINE.</h2>
+        <a href="#about" class="cta-button">Explore My Work →</a>
     </header>
 
-    <section class="today">
-      <div class="date" id="date"></div>
-      <div class="location" id="location"></div>
+    <section id="about" class="content-section">
+        <h3>The Black Titanium Philosophy</h3>
+        <p>
+            I am a [Your Profession] committed to **simplicity and human-centered design**. 
+            My work prioritizes clarity, intuitive experiences, and a refined aesthetic. 
+            I believe that great design is quiet, allowing the content to command attention.
+        </p>
+        <div class="skills-grid">
+            <span class="skill-tag">UX/UI</span>
+            <span class="skill-tag">Minimalism</span>
+            <span class="skill-tag">Development</span>
+        </div>
     </section>
 
-    <section class="times" id="times"></section>
-
-    <section class="next" id="next"></section>
-
-    <footer>
-      <small>Built for GitHub Pages</small>
-    </footer>
-  </main>
-
-  <div id="modal" class="modal hidden" role="dialog" aria-modal="true">
-    <div class="modal-content">
-      <h3>Settings</h3>
-      <label>Calculation method:
-        <select id="calcMethod"></select>
-      </label>
-      <label>Asr method:
-        <select id="asrMethod">
-          <option value="Standard">Shafi'i (Standard)</option>
-          <option value="Hanafi">Hanafi</option>
-        </select>
-      </label>
-      <label>Iqama offsets (mins) — Fajr,Dhuhr,Asr,Maghrib,Isha:
-        <input id="iqamaInput" placeholder="10,5,5,10,10" />
-      </label>
-      <label>Enable notifications:
-        <input type="checkbox" id="notifyToggle" />
-      </label>
-      <div class="modal-actions">
-        <button id="saveSettings">Save</button>
-        <button id="closeModal">Close</button>
-      </div>
-    </div>
-  </div>
-
-  <audio id="alarmSound" src="eam.mp3" preload="auto"></audio>
-
-  <!-- Add js/praytimes.js to your repo (see notes) -->
-  <script src="js/praytimes.js"></script>
-  <script src="app.js"></script>
+    <section id="contact" class="content-section contact-section">
+        <h3>Connect</h3>
+        <p>The conversation begins here.</p>
+        <a href="mailto:youremail@example.com" class="contact-link">youremail@example.com</a>
+        <a href="https://github.com/your-username" class="contact-link">GitHub</a>
+    </section>
 </body>
 </html>
