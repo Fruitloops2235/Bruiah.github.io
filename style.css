@@ -4,7 +4,6 @@
     --color-text-primary: #E0E0E0; /* Off-White */
     --color-text-secondary: #797982; /* Muted Titanium Gray */
     --color-accent-cta: #007AFF; /* Apple Blue for CTA */
-    /* UPDATED: Using Tajawal as the primary font for Arabic */
     --font-primary: 'Tajawal', sans-serif;
 }
 
@@ -15,21 +14,20 @@ body {
     font-family: var(--font-primary);
     margin: 0;
     padding: 0;
-    line-height: 1.8; /* Increased line-height for better Arabic readability */
-    /* NOTE: Centered text for the Hero/Header is fine, alignment will be right in content sections */
+    line-height: 1.8; /* Good line-height for Arabic RTL */
 }
 
 /* Header/Hero Section (Remains Center-Aligned for Impact) */
 .hero-section {
     padding: 15vh 10%; 
     border-bottom: 1px solid var(--color-text-secondary);
-    text-align: center; /* Center alignment is effective for hero text */
+    text-align: center; 
 }
 
 .hero-section h1 {
     font-size: 4em;
-    font-weight: 200; /* Used a slightly heavier weight than 100 for Arabic legibility */
-    letter-spacing: 0.1em; /* Reduced letter-spacing for Arabic */
+    font-weight: 200; 
+    letter-spacing: 0.1em; 
     margin-bottom: 0.2em;
 }
 
@@ -38,6 +36,9 @@ body {
     font-weight: 400;
     color: var(--color-text-secondary);
     margin-bottom: 3em;
+    max-width: 650px; 
+    margin-left: auto;
+    margin-right: auto;
 }
 
 /* CTA Button */
@@ -53,15 +54,14 @@ body {
 }
 
 .cta-button:hover {
-    background-color: #0056b3;
+    background-color: #0056b3; 
 }
 
-/* Content Sections */
+/* Content Sections (Back to the original, structural padding) */
 .content-section {
     padding: 10vh 20%;
     margin: 0 auto;
     max-width: 1000px;
-    /* ADDED: Alignment for content sections follows RTL standard */
     text-align: right; 
 }
 
@@ -75,15 +75,13 @@ body {
 .content-section p {
     font-size: 1.1em;
     color: var(--color-text-primary);
-    /* Crucial Change: Right-aligned text for Arabic flow */
     text-align: right; 
     margin: 20px 0;
 }
 
-/* Skill Tags (Detail-Oriented Element) */
+/* Skill Tags (Now 'Topics' or 'Categories') */
 .skills-grid {
     display: flex;
-    /* UPDATED: Aligning skills to the right side of the section */
     justify-content: flex-end; 
     gap: 15px;
     margin-top: 30px;
@@ -95,15 +93,146 @@ body {
     color: var(--color-text-secondary);
     border-radius: 20px;
     font-size: 0.85em;
-    /* Keeping the uppercase/bold feel for the tags */
+    font-weight: 500;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.skill-tag:hover {
+    background-color: var(--color-text-secondary);
+    color: var(--color-bg);
+}
+
+/* --- BLOG POSTS LIST STYLING (For index.html) --- */
+.posts-container {
+    max-width: 750px; 
+    padding-top: 5vh;
+}
+
+.post-entry {
+    padding: 30px 0;
+    border-top: 1px solid var(--color-text-secondary);
+}
+
+.posts-container h3 {
+    border-bottom: 1px solid var(--color-text-secondary);
+    padding-bottom: 10px;
+}
+
+.post-entry:first-of-type {
+    border-top: none; 
+}
+
+.post-entry h4 {
+    font-size: 1.6em;
     font-weight: 700;
+    color: var(--color-text-primary);
+    margin-bottom: 5px;
+    margin-top: 0;
+    transition: color 0.2s ease;
+}
+
+/* Make the whole link clickable and styled */
+.post-entry a {
+    text-decoration: none;
+    color: inherit;
+}
+.post-entry a:hover h4 {
+    color: var(--color-accent-cta);
+}
+
+
+.post-meta {
+    font-size: 0.9em;
+    color: var(--color-text-secondary);
+    margin-bottom: 15px;
+}
+
+.read-more-link {
+    display: block;
+    width: fit-content;
+    text-decoration: none;
+    font-size: 1em;
+    font-weight: 500;
+    color: var(--color-accent-cta);
+    transition: color 0.2s ease;
+    margin-right: 0;
+    margin-left: auto;
+}
+
+.read-more-link:hover {
+    color: var(--color-text-primary);
+}
+
+
+/* --- INDIVIDUAL ARTICLE PAGE STYLING --- */
+
+/* Minimal Navigation Header */
+.article-nav {
+    padding: 30px 20%;
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: right;
+    border-bottom: 1px solid var(--color-text-secondary);
+}
+
+.home-link {
+    color: var(--color-text-secondary);
+    text-decoration: none;
+    font-size: 1.1em;
+    transition: color 0.2s ease;
+}
+
+.home-link:hover {
+    color: var(--color-accent-cta);
+}
+
+
+/* Specific Styling for the Article Content */
+.article-page {
+    max-width: 750px; 
+    padding-top: 5vh;
+    padding-bottom: 5vh;
+}
+
+.article-header h1 {
+    font-size: 3em;
+    font-weight: 700;
+    margin-bottom: 0.2em;
+}
+
+.article-body {
+    font-size: 1.3em; 
+    line-height: 2; 
+    margin: 40px 0;
+}
+
+/* Quote Block (A subtle, sleek element) */
+.titanium-quote {
+    font-size: 1.5em;
+    font-style: italic;
+    color: var(--color-text-secondary); 
+    border-right: 5px solid var(--color-accent-cta); 
+    padding-right: 20px;
+    margin: 50px 0;
+    line-height: 1.6;
+}
+
+/* Minimal Footer */
+.footer-minimal {
+    padding-top: 5vh;
+    padding-bottom: 5vh;
+    text-align: center;
 }
 
 /* Contact Section Links */
+.contact-section {
+    padding-bottom: 10vh;
+    border-top: 1px solid var(--color-text-secondary);
+}
+
 .contact-section a {
-    /* Alignment for links is correct based on the section's text-align: right */
-    display: block;
-    margin: 15px 0;
+    display: inline-block;
+    margin-left: 20px; 
     font-size: 1.2em;
     color: var(--color-text-secondary);
     text-decoration: none;
@@ -112,4 +241,20 @@ body {
 
 .contact-section a:hover {
     color: var(--color-accent-cta);
+}
+
+/* Media Query for smaller screens (mobile optimization) */
+@media (max-width: 768px) {
+    .content-section, .article-nav {
+        padding: 5vh 5%;
+    }
+    .hero-section h1 {
+        font-size: 3em;
+    }
+    .content-section p, .article-body {
+        font-size: 1.1em;
+    }
+    .hero-section {
+        padding: 10vh 5%;
+    }
 }
